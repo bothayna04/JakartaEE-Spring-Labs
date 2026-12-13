@@ -41,7 +41,7 @@ cd TP06
 mvn test
 ```
 
-For Spring Boot labs with the appropriate plugin, use `mvn spring-boot:run`. Some exercises require local MySQL; configure your own database and credentials. In TP12, set `JWT_SECRET` to a long random local value before actual use; its default is a deliberately public demo value. TP13 takes Google OAuth credentials from `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. In TP00 and TP04, fill the Hibernate XML password locally if required.
+For Spring Boot labs with the appropriate plugin, use `mvn spring-boot:run`. Some exercises require local MySQL; configure your own database and credentials. For TP09–TP12, set `DEMO_ADMIN_PASSWORD` and `DEMO_USER_PASSWORD` locally before starting the exercises. TP12 also requires a long random `JWT_SECRET`. TP15 requires `MYSQL_ROOT_PASSWORD`; TP16 requires `GRAFANA_ADMIN_PASSWORD`. Do not commit these values. TP13 takes Google OAuth credentials from `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. In TP00 and TP04, fill the Hibernate XML password locally if required.
 
 These are learning exercises, not production services. No builds or runtime tests were rerun during consolidation.
 
